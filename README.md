@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="280" height="280" alt="vonkel-vonk" src="https://github.com/user-attachments/assets/1aeca04a-1fce-4236-8fed-27a3b3dcb2fa" />
+<img width="180" height="280" alt="vonkel-vonk" src="https://github.com/user-attachments/assets/1aeca04a-1fce-4236-8fed-27a3b3dcb2fa" />
 
 # Vonkel OS
 
