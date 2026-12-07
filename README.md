@@ -12,7 +12,7 @@ European · Local-first · Secure by design
 
 ---
 
-Vonkel OS is an AI-native operating system built in Europe. Instead of an AI that only chats, Vonkel works *with* your computer: it saves documents to your NAS, scans for viruses and finds the opening hours of your local shop on your own machine, under your control.
+Vonkel OS is an AI-native, immutable Linux distribution built in Europe on Debian. A local LLM runs on your own hardware via llama.cpp, no cloud, no telemetry. The model never touches a shell: it can only propose structured actions, which are validated, sandboxed and confirmed by you before anything changes.
 
 ### What makes Vonkel different
 
