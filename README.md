@@ -1,6 +1,7 @@
 <div align="center">
 
-# Vonkel OS
+# Vonkel OS <img width="280" height="280" alt="vonkel-vonk" src="https://github.com/user-attachments/assets/1aeca04a-1fce-4236-8fed-27a3b3dcb2fa" />
+
 
 **The operating system, reinvented.**<br>
 European · Local-first · Secure by design
