@@ -2,7 +2,7 @@
 
 # Vonkel OS
 
-**The operating system, reinvented.**
+**The operating system, reinvented.**<br>
 European · Local-first · Secure by design
 
 </div>
